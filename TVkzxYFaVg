@@ -1,0 +1,9 @@
+```python
+import random
+
+tasks = ["Complete the homework assignment", "Attend the meeting at 2pm", "Buy groceries for the week", "Call mom and wish her a happy birthday", "Go for a run in the park"]
+
+random_task = random.choice(tasks)
+
+print("Your random task for today is:", random_task)
+```
